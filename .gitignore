@@ -1,0 +1,75 @@
+# ===========================================
+# Horizon Sync Backend - Root .gitignore
+# ===========================================
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.cursor/
+.zencoder/
+.zenflow
+.kiro/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+.pytest_cache/
+.nx/
+
+# Integrated company frontend (local-only artifacts)
+horizon-frontend/node_modules/
+horizon-frontend/dist/
+horizon-frontend/.nx/
+horizon-frontend/test-results/
+.coverage
+htmlcov/
+.tox/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker volumes (if local)
+postgres_data/
+
+.nx/installation
+.nx/cache
+.nx/workspace-data

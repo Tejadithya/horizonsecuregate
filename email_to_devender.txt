@@ -1,0 +1,30 @@
+Subject: Horizon Sync Backend - Project Status Update
+
+Hi Devender,
+
+Hope you're doing well. Here's a quick summary of what I've been working on:
+
+1. **Project Setup**: Set up the Horizon Sync Backend - a microservices-based ERP system built with FastAPI and PostgreSQL.
+
+2. **Architecture**: The project has two main services:
+   - Identity Service (Port 8000) - Handles Authentication, Users, Roles, and Permissions
+   - Core Service (Port 8001) - Handles Inventory, Orders, Billing, and Warehouses
+
+3. **Docker Setup**: Configured Docker Compose to run all services (PostgreSQL, Identity Service, Core Service) with proper health checks and networking.
+
+4. **Running the Project**: Successfully started all Docker containers. All services are now healthy and running:
+   - PostgreSQL: localhost:5432
+   - Identity Service: http://localhost:8000
+   - Core Service: http://localhost:8001
+
+5. **API Documentation**: Both services have Swagger UI available for testing:
+   - http://localhost:8000/docs
+   - http://localhost:8001/docs
+
+6. **Test Credentials**: Created default test accounts:
+   - admin@example.com / Admin123!
+   - john.doe@example.com / User123!
+
+The project is now up and running. Let me know if you need any further details!
+
+Best regards
